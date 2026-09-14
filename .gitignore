@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/raw/*
+data/synthetic/*
+data/interim/*
+!data/raw/.gitkeep
+outputs/figures/*
+outputs/tables/*
+run*.log
+.DS_Store
+.venv/
